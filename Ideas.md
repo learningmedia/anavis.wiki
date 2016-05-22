@@ -1,0 +1,1 @@
+* Sounds can be collapsed ("F2")
